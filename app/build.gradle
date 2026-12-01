@@ -261,7 +261,7 @@ android {
     defaultConfig {
         applicationId "com.abulix.psiphon"
         resValue "string", "tray__authority", "${applicationId}.tray"
-        minSdkVersion 14
+        minSdkVersion 16
         compileSdk 35
         targetSdkVersion 35
         versionCode verCode
